@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "アプリ正式名称",
-  "short_name": "アプリ短縮名",
-  "description": "アプリの説明文",
+  "name": "web Dev Dictionary",
+  "short_name": "web Dev Dictionary",
+  "description": "web開発言語辞書",
   "lang": "ja",
   "start_url": "./",
   "scope": "./",
